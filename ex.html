@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>La grille responsive de bootstrap</title>
+</head>
+<body>
+    <style>
+        .ms{
+            height: 50%;
+            max-width: 50%;
+            border-radius: 2cm;
+        }
+        .mon-font{
+            font-family: "instap";
+        }
+    </style>
+    <!-- <img src="nim.jpg" alt=""> -->
+     <div class="container-fluid">
+        <h1> Classe container</h1>
+        <p  class="mon-font">Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+            Eos illo porro, a similique cum fugit animi iusto et deserunt
+            assumenda obcaecati, dolorem, nisi rem possimus corrupti molestias quibusdam
+            dolores mollitia.
+        </p>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-6">
+                <h2>Colonne 1</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A veritatis, in facilis placeat nobis illo nulla labore explicabo laborum earum fuga</p>
+                
+            </div>
+            <div class="col-12  col-md-6">
+                <h2>Colonne 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A veritatis, in facilis placeat nobis illo nulla labore explicabo laborum earum fuga</p>
+
+            </div>
+            <div class="col-12 col-md-6">
+                <h2>Colonne 3</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A veritatis, in facilis placeat nobis illo nulla labore explicabo laborum earum fuga</p>
+
+            </div>
+            <div class="col-12 col-md-6">
+                <h2>Colonne 4</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A veritatis, in facilis placeat nobis illo nulla labore explicabo laborum earum fuga</p>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="mx-auto my-auto">
+            <img class="img-fluid ms"src="img.jpg" alt="">
+            <!-- img-thumbnail: bordures sur l'image -->
+        </div>
+        <div class="mt-4 pt-2 bg-secondary">
+            <table class="table borderd table-hover table-bordered">
+                <!-- table-striped: permet de mettre des rayures des un tableau -->
+                <thead >
+                    <tr class="table-primary">
+                        <th class="text-primary ps-3">Nom</th>
+                        <th class="text-primary ps-3">Prenom</th>
+                        <th class="text-primary ps-3">Age</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-light">
+                        <td>ADA</td>
+                        <td>Vicky</td>
+                        <td>12</td>
+                    </tr>                   
+                </tbody>
+                 <tbody>
+                    <tr class="table-primary">
+                        <td>ESSOMBA</td>
+                        <td>Fidele</td>
+                        <td>19</td>
+                    </tr>                   
+                </tbody> 
+                <tbody>
+                    <tr>
+                        <td>ESSO</td>
+                        <td>Shalom</td>
+                        <td>22</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="row py-3">
+            <div class="col">
+                <!-- rounded-5, rounded-pill, rounded-circle -->
+                <p class="border border-primary border-2 px-2 py-2 rounded">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat, amet provident? Iusto odit molestiae quam totam quod eaque ipsum facilis sunt sit inventore doloremque in dolorem, reprehenderit sint ratione commodi maxime minus accusamus eligendi. Quasi voluptas, veritatis fugiat ad deserunt possimus iste earum nesciunt officiis voluptate quibusdam inventore eos? Earum.</p>
+            </div>
+            <div class="col">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cupiditate blanditiis, eaque quidem, vel ut accusantium tempore pariatur iste odit labore assumenda nulla doloribus eveniet, quia consectetur vero impedit totam.</p>
+            </div>
+            <p></p>
+        </div>
+        <div class="container">
+            <h3>Display</h3>
+            <p class="bg-primary text-white px-2 d-lg-none">Un premier paragraphe affichage sur smarthphone</p>
+            <p class="bg-info text-white px-2 d-sm-none d-lg-block">Un deuxieme paragraphe affichage sur grand ecran</p>
+            <!-- d-sm-none, d-md-none sont a tester et a comprendre -->
+        </div>
+
+        <div class="container m-5 bg-transparent">
+            <h3>Shadow</h3>
+            <div class="row">
+                <div class="col mx-3 shadow shadow-success">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, veritatis?</p>
+                </div>
+                <div class="col mx-3 shadow-sm shadow-danger">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, veritatis?</p>
+                </div>
+                <div class="col mx-3 shadow-lg shadow-primary">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, veritatis?</p>
+                </div>
+                 
+            </div>
+        </div>
+
+        <div style="height: 220px;" class="container bg-info ">
+            <h3>Les flexboxs</h3>
+            <div class="p-2 text-white bg-primary">1</div>
+            <div class="p-2 text-white bg-secondary">2</div>
+            <div class="p-2 text-white bg-danger">3</div>
+            <!-- d-flex flex-row-reverse ou column pour un alignement en ligmes ou colennes -->
+        </div>
+         
+        <div class="container my-4">
+            <h3>Le composant ALERT</h3>
+            <div class="alert alert-info alert-dismissible">
+                <p> Un message de couleur info <a class="alert-link"  style="font-family: ALGER; font-style: italic;" href="#">mettre un lien</a>
+                    <button class="btn-close" data-bs-dimiss="alert" area-label="close"></button>
+                    <!-- data-bs-dismiss pour faire fonctinner le btn close et fermer un message d'alert -->
+                </p>
+            </div>
+            <div class="alert alert-secondary alert-dismissible">
+                Un message de couleur secondary <a  class="alert-link" style="font-family: ALGER; font-style: italic;" href="#">mettre un lien</a>
+                    <button class="btn-close" data-bs-dimiss="alert" area-label="close"></button>
+                 
+            </div>
+            <div class="alert alert-danger alert-dismissible">
+                    <button class="btn-close" data-bs-dimiss="alert" area-label="close"></button>
+                Un message de couleur danger 
+            </div>
+            <div class="alert alert-warning alert-dismissible">
+                    <button class="btn-close" data-bs-dimiss="alert" area-label="close"></button>
+                Un message de couleur warning 
+            </div>
+            <div class= "alert alert-primary alert-dismissible" >Un message de couleur table-primary 
+                    <button class="btn-close" data-bs-dimiss="alert" area-label="close"></button>
+
+            </div>
+
+            <script src="https://cdn.jsdlivr.net/npm/bootstrap@5.2.3/dist/js/bootstarp.bundle.min.js" intyegrity="sha384-kenUIKFd8I@4zVF0s0G1M5b4hcpxyD9F7jL+jjxkk+Q2h455rVXX/7HAuoJl+0I4" crossorigin="anonymous"></script>
+        </div>
+
+        <div class="container">
+            <h3>Le composant carousel </h3>
+            <div id="diaporama" class="carousel slide" data-bs-ride="carousel">
+                <div  class="carouse inner">
+                    <div class="carousel-item active">
+                        <img src="img.jpg" alt="" class="d-block w-100 h-50">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="im_insta.png" class="d-block w-100 h-50">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img.jpg" alt="" class="d-block w-100 h-50">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="ins.TTF" class="d-block w-100 h-50">
+                    </div>
+                </div>
+                
+                <button class="carousel-control-pev" type="button">
+                    <span class="carousel-control-pev-icon" data-bs-target="#diaporama" data-bs-target="prev"> </span>
+                </button>
+                <button class="carousel-control-next" type="button"data-bs-target="#diaporama" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"> </span>
+                </button>
+                <!-- data-bs-ride="carousel" pour faire defiler des photos de maniere auto  -->
+            </div>
+
+
+        </div>
+    </div>
+    
+</body>
+</html>
